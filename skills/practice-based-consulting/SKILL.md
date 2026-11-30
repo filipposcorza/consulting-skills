@@ -30,7 +30,7 @@ This skill ships with structured reference files under `references/`:
 
 - **`consulting-business-development.md`** — Designing consulting offer catalogs (micro/medium/structured tiers), pricing, lead gen routines (1h/week), timeline planning for income targets, DM scripts, and KPI tracking. Load this when the user asks for help building their own freelance/consulting pipeline rather than extracting client advice.
 
-- **`consulting-agent-skill-design.md`** — Designing AI agent skills that augment a consulting practice. Covers the ontology-driven methodology (load DOS + Ontologia Professionale → derive 5-level skill hierarchy → validate against Px/Ix/Fx → create vault project). Use when the user asks "what skills should an agent like you have to support my consulting practice?" (Absorbed from former `ai-augmented-consulting` skill; see `references/ontology-derived-project-creation.md` for a worked example.)
+- **`consulting-agent-skill-design.md`** — Designing AI agent skills that augment a consulting practice. Covers the ontology-driven methodology (load DOS + Ontologia Professionale → derive 5-level skill hierarchy → validate against Px/Ix/Fx → create vault project). Use when the user asks "what skills should an agent like you have to support my consulting practice?" (Absorbed from former `ai-augmented-consulting` skill.)
 
 - **`workflow-automation-audit.md`** — Mapping a solo professional's daily work tasks to identify what's delegable, automatable with AI agents, and what stays strategic. Covers the structured interview protocol (domain-by-domain), the Process×Task×Strumento×Tempo matrix, the 3-axis classification (delegabile/automatizzabile/strategico), and the agent design path. Load this when the user wants to audit their own workflow as a precursor to building dedicated agents.
 
@@ -71,11 +71,9 @@ Full workflow and calculator at `references/italian-labor-costs.md` and `referen
 - Moltiplicatore RAL→costo: ~1.389×
 - IRPEF scaglioni: 0-28K 23%, 28K-50K 35%, oltre 50K 43%
 
-**The "socio SRL + amministratore + dividendi" alternative** is documented in `references/scenario-ibrido-socio-srl.md`. Use when the user asks about alternatives to hiring an employee.
+**The "socio SRL + amministratore + dividendi" alternative** — use when the user asks about alternatives to hiring an employee (ownership/compensation structuring).
 
 ### Absorbed: Italian Social Enterprise Advisory (formerly separate skill)
-
-Full framework at `references/italian-social-enterprise.md`.
 
 **Three legal models compared:**
 | Feature | Impresa Sociale interna | Srl Benefit + ETS | Cooperativa Sociale |
@@ -87,8 +85,6 @@ Full framework at `references/italian-social-enterprise.md`.
 **Recommendation ladder:** Subito → restare ETS e validare. 12-18 mesi → Impresa Sociale interna. Con investitore → Srl Benefit.
 
 ### Absorbed: Financial Modeling for Consulting (formerly separate skill)
-
-Full workflow at `references/financial-modeling.md`.
 
 Build a financial twin of a consulting business: extract revenue data from Google Sheets, simulate future scenarios via Monte Carlo, and calculate net after taxes (forfettario + Inarcassa).
 

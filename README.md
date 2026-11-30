@@ -18,6 +18,8 @@ Created by [Filippo Scorza](https://github.com/filipposcorza).
 | **workshop-facilitation-co-designer** | Design workshops and facilitation sessions: agenda, materials, key questions, expected outputs |
 | **red-team-simulation-partner** | Simulates client conversations: skeptical CEO, CHRO selling internally, roadmap stress-test |
 | **practice-based-consulting** | Extract client-facing advice from curated knowledge base, maps problems to proven frameworks |
+| **client-world-model-keeper** | Builds and keeps active the client model (stakeholders, history, maturity, tensions) |
+| **proposal-designer-ontologico** | Produces structured offer drafts from client context, Px diagnosis and candidate intervention |
 
 ## Install
 
@@ -36,7 +38,12 @@ skills/
 ├── content-positioning-engine/SKILL.md
 ├── workshop-facilitation-co-designer/SKILL.md
 ├── red-team-simulation-partner/SKILL.md
-└── practice-based-consulting/SKILL.md
+├── practice-based-consulting/SKILL.md
+│   ├── references/        # methodology references (17 files)
+│   ├── templates/         # client-world-model template
+│   └── scripts/           # utility scripts
+├── client-world-model-keeper/SKILL.md
+└── proposal-designer-ontologico/SKILL.md
 ```
 
 ## License

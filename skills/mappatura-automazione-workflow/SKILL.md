@@ -145,7 +145,6 @@ Carica questa skill quando il professionista chiede:
 - **Gumroad come fonte lead è spesso dimenticata.** Il professionista ha prodotti gratuiti che generano lead ma non li traccia come pipeline. Controlla direttamente via API REST (`GET /v2/products?access_token=<token>`) prima di chiedere — estrai sales_count e verifica se i prodotti sono a prezzo zero (lead magnet), non fidarti del ricordo del professionista.
 - **Lead magnet zero-price ≠ zero valore.** I download gratuiti generano contatti pre-qualificati spesso più caldi dei lead freddi. Non ignorarli. Segmenta per prodotto scaricato: chi scarica 2+ prodotti è lead caldo.
 - **GA4 scope OAuth va aggiunto, non sostituito.** Quando estendi l'autorizzazione Google, includi TUTTI gli scope esistenti più il nuovo, altrimenti perdi accesso a drive/sheets/calendar.
-- **Lead magnet zero-price ≠ zero valore.** I download gratuiti generano contatti pre-qualificati spesso più caldi dei lead freddi. Non ignorarli.
 - **Delivery non è pipeline.** Workshop e formazione correnti sono consegna, non vendita. Distinguili nel mapping per non gonfiare la pipeline.
 - **Cron job: la schedule va in formato cron, non in linguaggio naturale.** `cronjob(action='create', schedule='0 9 * * 1')` funziona; `schedule='every monday 09:00'` no. Usa cron syntax o formato ISO/relativo (`30m`, `2h`).
 

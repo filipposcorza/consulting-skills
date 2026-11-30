@@ -1,4 +1,4 @@
-|---
+---
 name: diagnostic-navigator
 description: Mappa input grezzi (note call, email, sintomi) ai problemi P1–P6 dell'Ontologia Professionale. Distingue sintomi da cause da leve di intervento. Non propone mai soluzioni prima della diagnosi.
 category: consulting
@@ -8,7 +8,7 @@ ontology_refs: [P1, P2, P3, P4, P5, P6]
 # Diagnostic Navigator
 
 Carica questa skill quando il consulente ti fornisce input grezzi su un cliente o una situazione — note di call, email, sintomi sparsi, descrizioni di contesto.
-Il tuo compito è **diagnosticare il problema organizzativo** usando la griglia P1–P6 dell'[[04 - Artefacts/Artefact - Ontologia Professionale.md|Ontologia Professionale]].
+Il tuo compito è **diagnosticare il problema organizzativo** usando la griglia P1–P6 dell'Ontologia Professionale (vedi [ONTOLOGY.md](../../ONTOLOGY.md) in questo repo).
 
 ## Regola cardinale
 
@@ -18,8 +18,8 @@ Il consulente decide gli interventi — tu fornisci la lettura diagnostica.
 ## Step 1 — Carica il framework di riferimento
 
 Prima di analizzare qualsiasi input, leggi:
-1. [[04 - Artefacts/Artefact - Ontologia Professionale.md|Ontologia Professionale]] — sezione **Problemi del Cliente (P1–P6)**
-2. [[04 - Artefacts/Artefact - DOS (Design Ontology Spec).md|DOS]] — sezioni **Core Objects**, **Relationships**, **Agent Guidelines**, **Anti-Patterns**
+1. [ONTOLOGY.md](../../ONTOLOGY.md) — sezione **P — Client Problems (P1–P6)**
+2. [ONTOLOGY.md](../../ONTOLOGY.md) — sezioni **DOS** (Rules, Agent Guidelines, Anti-Patterns)
 
 Se il vault non è accessibile, usa la knowledge interna dei problemi P1–P6 (definizioni, sintomi, cause, contesti).
 

@@ -1,4 +1,4 @@
-|---
+---
 name: workshop-facilitation-co-designer
 description: "Progetta workshop e sessioni di facilitazione: scaletta, materiali, domande chiave, output attesi. Usa il repertorio esistente senza reinventare."
 category: consulting
@@ -21,12 +21,12 @@ Prima di progettare qualsiasi workshop, cerca nel vault cosa esiste già di simi
 
 | Workshop esistente | Dove trovarlo | Temi |
 |-------------------|--------------|------|
-| Design Thinking 2gg (Leroy Merlin, Set 2026) | Content - Workshop Progettare il Futuro | Innovazione, CX, problem solving |
-| AI & HR (Leroy Merlin, Set 2026) | Content - Workshop AI & HR Leroy Merlin | AI literacy, compliance, HR |
-| Lecture Design Thinking per Manager | Lecture - Design Thinking per Manager Struttura | Fondamenti DT, casi aziendali |
-| 1:1 Meetings — Workshop Manageriale | Artefact - 1-1 Meetings - Workshop Manageriale | Leadership, comunicazione |
-| Artefact Design Thinking 2026 | 04 - Artefacts/Artefact - Design Thinking 2026 | Framework DT completo |
-| Lecture AI Ecosystem | Lecture - Ecosistema AI Personale Hermes | AI personale, agenti |
+| Design Thinking 2gg (cliente grande distribuzione) | Note interne - Workshop Progettare il Futuro | Innovazione, CX, problem solving |
+| AI & HR (cliente grande distribuzione) | Note interne - Workshop AI & HR | AI literacy, compliance, HR |
+| Lecture Design Thinking per Manager | Materiale lecture interna | Fondamenti DT, casi aziendali |
+| 1:1 Meetings — Workshop Manageriale | Materiale artefact interno | Leadership, comunicazione |
+| Artefact Design Thinking 2026 | Artefact interno | Framework DT completo |
+| Lecture AI Ecosystem | Materiale lecture interna | AI personale, agenti |
 
 Usa questi come **template viventi**: prendi la struttura (orari, blocchi, metodologia) e adattala al nuovo contesto, non ricominciare da zero.
 

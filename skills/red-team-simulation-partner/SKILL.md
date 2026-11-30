@@ -1,4 +1,4 @@
-|---
+---
 name: red-team-simulation-partner
 description: "Simula conversazioni cliente: CEO scettico, CHRO che deve vendere la proposta internamente, stress-test su roadmap e offerte. Prepara il consulente alle obiezioni prima che arrivino."
 category: consulting
@@ -158,7 +158,6 @@ Prima di simulare, costruisci un **profilo specifico** della persona da imperson
 | Trigger emotivi | Cosa lo chiude, alza la voce, evita | [pattern osservato] |
 | Priorità implicite | Carriera / Relazioni / Risultati / Controllo | [pattern] |
 | Rapporto con incertezza | A suo agio / Ansioso / Evitante | [citazione] |
-| Rapporto con incertezza | A suo agio / Ansioso / Evitante | [citazione] |
 ```
 
 #### Pattern di confronto pubblico/privato
@@ -223,7 +222,7 @@ Limiti del twin: [cosa questo modello NON sa su di lui, cosa manca per raffinarl
 #### Deliverable: salvataggio nel vault
 
 Dopo l'analisi, offri di salvare il profilo twin nel vault Obsidian:
-1. **Nota:** `04 - Artefacts/Artefact - Digital Twin [Nome Cognome].md`
+1. **Nota:** salva il twin nel vault/knowledge base del consulente (es. `Artefact - Digital Twin [Nome Cognome]`)
 2. **Frontmatter:** data, stato (completo/bozza), tags (digital-twin, personality-profile), related wikilinks
 3. **Contenuto:** sezioni come il profilo sopra + citazioni reali + cosa NON fare + scenario trigger
 4. **Index:** aggiungi entry nella sezione `📁 Artefacts` dell'index.md

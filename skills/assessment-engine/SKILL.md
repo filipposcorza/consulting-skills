@@ -1,4 +1,4 @@
-|---
+---
 name: assessment-engine
 description: "Gestisce il ciclo completo di un assessment I5: survey design, interviste strutturate, analisi, report, roadmap. Include Digital Readiness Checkup, ONA light, OKR maturity."
 category: consulting

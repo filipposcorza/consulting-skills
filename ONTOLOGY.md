@@ -98,6 +98,7 @@ Skills reference rules (R), guidelines (G), and anti-patterns (AP) from the Desi
 
 | Code | Rule |
 |------|------|
+| **R1** | A project must have at least one Client and one associated Intervention |
 | **R2** | Every intervention has at least one corresponding framework (Fx) |
 | **R3** | Every deliverable has a Definition of Done |
 | **R5** | The problem maps to at least one intervention |

@@ -1,4 +1,4 @@
-|---
+---
 name: intervention-architect
 description: Dato un problema diagnosticato (P1–P6), propone opzioni d'intervento (I1–I6) con framework associati (F1–F6). Modula tra versioni light/standard/trasformativa. Include durata, ticket, rischi.
 category: consulting
@@ -21,13 +21,13 @@ Se il consulente chiede "che intervento mi suggerisci per X?" senza diagnosi, fe
 
 ## Step 1 — Carica il framework di riferimento
 
-Leggi dall'[[04 - Artefacts/Artefact - Ontologia Professionale.md|Ontologia Professionale]]:
+Leggi da [ONTOLOGY.md](../../ONTOLOGY.md) — sezione **P — Client Problems**:
 - Sezione **Interventi Consulenziali (I1–I6)** — tabella completa con durata, ticket, scalabilità
 - Sezione **Framework & Pratiche (F1–F6)** — mappa framework → problemi
 - Sezione **Offerta (6 aree)** — dettaglio per ogni offerta
 - Sezione **Contesto del Cliente** — tipo, settore, maturità
 
-Leggi dal [[04 - Artefacts/Artefact - DOS (Design Ontology Spec).md|DOS]]:
+Leggi da [ONTOLOGY.md](../../ONTOLOGY.md) — sezione **DOS** (Rules, Guidelines, Anti-Patterns):
 - Sezione **Relationships** — le regole di collegamento
 - Sezione **Rules (R1–R10)** — vincoli di consistenza
 

@@ -1,4 +1,4 @@
-|---
+---
 name: content-positioning-engine
 description: Pianifica e produce contenuti (LinkedIn, blog The Work Paradigm, newsletter) allineati ai framework F1–F6 e ai principi del Manifesto AI (R9 del DOS). Suggerisce topic basati su progetti attivi, framework da veicolare, eventi/trend.
 category: consulting
